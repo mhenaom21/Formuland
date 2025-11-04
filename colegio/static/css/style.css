@@ -1,0 +1,59 @@
+/* static/css/style.css */
+body {
+  background: #f6f8fa;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  padding-bottom: 40px;
+}
+
+.container-card {
+  max-width: 720px;
+  margin: 40px auto;
+}
+
+/* Card styling */
+.card-custom {
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(30,30,30,0.08);
+}
+
+/* Form inputs nicer */
+.form-control-custom {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d6dbe0;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background: linear-gradient(180deg,#2d8cff,#0069f3);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(45,137,255,0.18);
+}
+
+.btn-secondary-custom {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* Success box */
+.success-box {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(30,30,30,0.06);
+  text-align: center;
+}
+
+/* Error text */
+.text-error { color: #d63333; font-size: 0.9rem; }

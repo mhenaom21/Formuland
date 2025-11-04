@@ -1,0 +1,34 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro de Estudiantes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+  <div class="container-card">
+    <div class="card-custom" style="background:white;padding:24px;">
+      <h2>Registro de Estudiantes</h2>
+      <form method="post" novalidate data-validated="true">
+        {% csrf_token %}
+        {% for field in form %}
+          <div style="margin-bottom:12px;">
+            <label>{{ field.label_tag }}</label><br>
+            {{ field }}
+            {% for error in field.errors %}
+              <div class="text-error">{{ error }}</div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+        <button class="btn-primary-custom" type="submit">Registrar</button>
+        <a class="btn-secondary-custom" href="{% url 'registrar' %}">Limpiar</a>
+      </form>
+    </div>
+  </div>
+
+  <script src="{% static 'js/validations.js' %}"></script>
+</body>
+</html>
+

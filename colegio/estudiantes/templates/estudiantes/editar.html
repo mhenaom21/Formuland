@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Editar Estudiante</title>
+  <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+  <div class="container-card">
+    <div class="card-custom" style="background:white;padding:18px;">
+      <h2>Editar: {{ alumno.nombre }}</h2>
+      <form method="post" novalidate data-validated="true">
+        {% csrf_token %}
+        {% for field in form %}
+          <div style="margin-bottom:12px;">
+            <label>{{ field.label_tag }}</label><br>
+            {{ field }}
+            {% for error in field.errors %}
+              <div class="text-error">{{ error }}</div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+        <button class="btn-primary-custom" type="submit">Guardar</button>
+        <a class="btn-secondary-custom" href="{% url 'lista' %}">Cancelar</a>
+      </form>
+    </div>
+  </div>
+  <script src="{% static 'js/validations.js' %}"></script>
+</body>
+</html>
