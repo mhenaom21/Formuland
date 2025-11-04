@@ -1,0 +1,27 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro Estudiante 🕸️</title>
+  <link rel="stylesheet" href="{% static 'estudiantes/css/spiderman.css' %}">
+</head>
+<body>
+  <div class="card-spiderman">
+    <h2>Registro de Estudiante</h2>
+    <form method="post" novalidate>
+      {% csrf_token %}
+      {% for field in form %}
+        <div>
+          <label>{{ field.label }}</label>
+          {{ field }}
+          {% for error in field.errors %}
+            <div class="field-error">{{ error }}</div>
+          {% endfor %}
+        </div>
+      {% endfor %}
+      <button type="submit" class="button-spiderman">Registrar</button>
+    </form>
+  </div>
+</body>
+</html>

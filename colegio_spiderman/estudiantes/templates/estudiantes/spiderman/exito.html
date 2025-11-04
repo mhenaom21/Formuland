@@ -1,0 +1,16 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro Exitoso 🕷️</title>
+  <link rel="stylesheet" href="{% static 'estudiantes/css/spiderman.css' %}">
+</head>
+<body>
+  <div class="card-spiderman">
+    <h2>✅ ¡Registro exitoso!</h2>
+    <p>El estudiante fue guardado correctamente.</p>
+    <a href="{% url 'formulario' %}" class="button-spiderman">Nuevo registro</a>
+  </div>
+</body>
+</html>

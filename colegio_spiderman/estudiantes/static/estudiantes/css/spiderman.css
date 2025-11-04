@@ -1,0 +1,73 @@
+/* === Estilo Clásico Spider-Man === */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(180deg, #0c0c0c 0%, #1c1c1c 100%);
+  color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card-spiderman {
+  width: 400px;
+  background: #121212;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+  border: 2px solid #e62429;
+}
+
+h2 {
+  text-align: center;
+  color: #e62429;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #0055ff;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #0055ff;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #e62429;
+  box-shadow: 0 0 8px #e62429;
+}
+
+label {
+  font-weight: 500;
+  color: #aad4ff;
+  text-align: left;
+  display: block;
+}
+
+.button-spiderman {
+  width: 100%;
+  background: linear-gradient(90deg, #e62429, #0055ff);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.button-spiderman:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff3030, #0077ff);
+}
+
+.field-error {
+  color: #ff6b6b;
+  font-size: 0.9em;
+}
+
